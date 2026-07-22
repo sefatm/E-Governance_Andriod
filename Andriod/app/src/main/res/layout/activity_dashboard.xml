@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary">
+
+    <ScrollView
+        android:id="@+id/mainScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/footerContainer"
+        android:fillViewport="true"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <!-- Enhanced Header with Gradient and Govt Logo -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                android:background="@drawable/bg_gradient_header"
+                android:padding="20dp"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <!-- Watermark Icon (Subtle) -->
+                <ImageView
+                    android:id="@+id/ivGovtWatermark"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="-20dp"
+                    android:alpha="0.08"
+                    android:contentDescription="Watermark" />
+
+                <!-- Top Header Bar -->
+                <RelativeLayout
+                    android:id="@+id/topBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp">
+
+                    <!-- Govt Logo Small -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        app:cardCornerRadius="20dp"
+                        app:cardElevation="2dp"
+                        app:cardBackgroundColor="@color/white"
+                        app:strokeWidth="1dp"
+                        app:strokeColor="@color/accent_secondary">
+                        <ImageView
+                            android:id="@+id/ivSmallGovtLogo"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="6dp"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="Govt Logo" />
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <!-- Profile Action -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cvProfile"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_alignParentRight="true"
+                        app:cardCornerRadius="20dp"
+                        app:cardElevation="4dp"
+                        app:cardBackgroundColor="@color/white"
+                        app:strokeColor="#E0E0E0"
+                        app:strokeWidth="1dp">
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/ic_user"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:contentDescription="Profile"
+                            app:tint="@color/bg_dark"/>
+                    </com.google.android.material.card.MaterialCardView>
+                </RelativeLayout>
+
+                <!-- User Greeting -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/topBar"
+                    android:layout_marginTop="4dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Welcome to Digital Portal,"
+                        android:textColor="#CCFFFFFF"
+                        android:textSize="12sp"
+                        android:fontFamily="sans-serif-medium"
+                        android:letterSpacing="0.02"/>
+
+                    <TextView
+                        android:id="@+id/tvUserName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sefat Mahmud"
+                        android:textColor="@color/white"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif-black"
+                        android:layout_marginTop="0dp"/>
+
+                    <!-- Role Badge -->
+                    <TextView
+                        android:id="@+id/tvUserRole"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Verified Citizen"
+                        android:textColor="@color/bg_dark"
+                        android:textSize="9sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="2dp"
+                        android:background="@drawable/bg_badge_info"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="3dp"
+                        android:textAllCaps="true"
+                        android:letterSpacing="0.08"
+                        app:backgroundTint="@color/white"/>
+                </LinearLayout>
+
+                <!-- Floating Info Card -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="-20dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="4dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="12dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:src="@drawable/ic_shield"
+                            app:tint="@color/success_green"
+                            android:contentDescription="Shield"/>
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Your National ID is verified and secure"
+                            android:textColor="@color/text_primary"
+                            android:textSize="11sp"
+                            android:layout_marginStart="10dp"
+                            android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </RelativeLayout>
+
+            <!-- Spacing for floating card -->
+            <View android:layout_width="match_parent" android:layout_height="30dp"/>
+
+            <!-- Section Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Smart Digital Services"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:paddingStart="24dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="24dp"/>
+
+            <!-- Services Grid 2x2 -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:padding="16dp"
+                android:useDefaultMargins="true">
+
+                <!-- Card 1: E-Voting -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardVoting"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="0.5dp"
+                    app:strokeColor="#EAEAEA"
+                    app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="20dp" android:gravity="center">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="56dp" android:layout_height="56dp"
+                            app:cardCornerRadius="28dp" app:cardElevation="0dp"
+                            app:cardBackgroundColor="#F1F8E9" android:layout_marginBottom="12dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                                android:src="@drawable/ic_election" app:tint="#43A047"
+                                android:layout_gravity="center" android:contentDescription="Voting"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="E-Voting" android:textColor="@color/text_primary"
+                            android:textSize="14sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Card 2: E-Tender -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardTender"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="0.5dp"
+                    app:strokeColor="#EAEAEA"
+                    app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="20dp" android:gravity="center">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="56dp" android:layout_height="56dp"
+                            app:cardCornerRadius="28dp" app:cardElevation="0dp"
+                            app:cardBackgroundColor="#E3F2FD" android:layout_marginBottom="12dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                                android:src="@drawable/ic_tender" app:tint="#1E88E5"
+                                android:layout_gravity="center" android:contentDescription="Tender"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="E-Tender" android:textColor="@color/text_primary"
+                            android:textSize="14sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Card 3: Family Card -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardFamily"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="0.5dp"
+                    app:strokeColor="#EAEAEA"
+                    app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="20dp" android:gravity="center">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="56dp" android:layout_height="56dp"
+                            app:cardCornerRadius="28dp" app:cardElevation="0dp"
+                            app:cardBackgroundColor="#F3E5F5" android:layout_marginBottom="12dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                                android:src="@drawable/ic_family_card" app:tint="#8E24AA"
+                                android:layout_gravity="center" android:contentDescription="Family"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Family Card" android:textColor="@color/text_primary"
+                            android:textSize="14sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Card 4: Health/EPI -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardHealth"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="0.5dp"
+                    app:strokeColor="#EAEAEA"
+                    app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="20dp" android:gravity="center">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="56dp" android:layout_height="56dp"
+                            app:cardCornerRadius="28dp" app:cardElevation="0dp"
+                            app:cardBackgroundColor="#FFEBEE" android:layout_marginBottom="12dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                                android:src="@drawable/ic_health" app:tint="#E53935"
+                                android:layout_gravity="center" android:contentDescription="Health"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Health / EPI" android:textColor="@color/text_primary"
+                            android:textSize="14sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </GridLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Official Govt Footer (Sticky Bottom) -->
+    <LinearLayout
+        android:id="@+id/footerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:layout_alignParentBottom="true"
+        android:gravity="center">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F0F0F0"
+            android:layout_marginBottom="5dp"
+            android:layout_marginHorizontal="40dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Official Digital Service"
+            android:textColor="@color/text_hint"
+            android:textSize="10sp"
+            android:textAllCaps="true"
+            android:letterSpacing="0.1"
+            android:fontFamily="sans-serif-medium"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Madaripur Municipality"
+            android:textColor="@color/bg_dark"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Government of the People's Republic of Bangladesh"
+            android:textColor="@color/text_secondary"
+            android:textSize="10sp"
+            android:layout_marginTop="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Version 2.0.4"
+            android:textColor="@color/text_hint"
+            android:textSize="9sp"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,46 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.factorypath
+.settings/
+
+# Local configuration
+local.properties
+**/local.properties
+.env
+.env.*
+
+# Android/Gradle build files
+.gradle/
+build/
+**/build/
+bin/
+**/bin/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Maven/Spring build files
+target/
+**/target/
+
+# Generated/runtime uploads and private documents
+uploads/
+**/uploads/
+governance2/src/main/resources/uploads/
+governance2/target/classes/uploads/
+
+# Database dumps can contain private citizen data
+*.sql
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

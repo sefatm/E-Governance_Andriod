@@ -1,0 +1,305 @@
+<resources>
+    <string name="app_name">EGovernance</string>
+
+    <!-- General -->
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="all">All</string>
+    <string name="search">Search</string>
+    <string name="verify">Verify</string>
+    <string name="search_by_name_nid">Search by Name or NID</string>
+    <string name="loading">Loading&#8230;</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="unauthorized">Unauthorized. Please login again.</string>
+    <string name="otp_sent_msg">OTP has been sent to your registered mobile number.</string>
+    <string name="server_connection_failed">Server connection failed.</string>
+    <string name="no_data_found">No data found.</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="login_btn">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="logout_confirm_msg">Are you sure you want to logout?</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="personal_info">Personal Information</string>
+    <string name="current_password">Current Password</string>
+    <string name="password_min_chars">Password must be at least 6 characters</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="citizen">Citizen</string>
+    <string name="full_name">Full Name</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="nid_number">NID Number</string>
+    <string name="address">Address</string>
+
+    <!-- Modules -->
+    <string name="e_voting_service">E-Voting Service</string>
+    <string name="e_voting">E-Voting</string>
+    <string name="e_voting_sub">Participate in local elections</string>
+    <string name="e_tender_service">E-Tender Service</string>
+    <string name="e_tender">E-Tender</string>
+    <string name="e_tender_sub">View and apply for tenders</string>
+    <string name="health_service_epi">Health Service (EPI)</string>
+    <string name="health_service">Health Service</string>
+    <string name="health_service_sub">Child vaccination and health tracking</string>
+    <string name="family_card_tcb">Family Card (TCB)</string>
+    <string name="family_card_sub">Apply for and manage TCB family cards</string>
+    <string name="family_card">Family Card</string>
+
+    <!-- Hub Dashboard -->
+    <string name="smart_municipal_services">Smart Municipal Services</string>
+    <string name="welcome">Welcome</string>
+    <string name="municipal_portal">Municipal Portal</string>
+    <string name="footer_title">Government of the People\'s Republic of Bangladesh</string>
+    <string name="action_settings">Settings</string>
+    <string name="services">Services</string>
+    <string name="digital_service_portal">Digital Municipal Service Portal</string>
+    <string name="digital_voting_system">Digital Voting System</string>
+    <string name="apply_voting_desc">Voter registration and secure online voting</string>
+    <string name="etender_portal">E-Tender Portal</string>
+    <string name="apply_tender_desc">Apply for government tenders and track bids</string>
+    <string name="child_vaccination_epi">Child Vaccination (EPI)</string>
+    <string name="epi_desc">Register your child for EPI vaccination and see the schedule</string>
+    <string name="family_card_desc">TCB Family Card to collect daily necessities at low prices.</string>
+    <string name="system_settings">System Settings</string>
+    <string name="app_config_profile">App configuration and profile management</string>
+    <string name="edit_profile_desc">Update your profile details and password</string>
+    <string name="user_role_approval">User Role Approval</string>
+    <string name="user_role_approval_desc">Approve or reject user role requests</string>
+    <string name="municipal_admin_panel">Municipal Admin Panel</string>
+    <string name="manage_all_services">Manage all municipal services and approvals</string>
+    <string name="e_tender_admin_sub">Manage tenders and bids</string>
+    <string name="family_card_admin_sub">Manage TCB cards and distribution</string>
+    <string name="health_service_admin_sub">Manage EPI vaccinations</string>
+    <string name="results_analysis">Results Analysis</string>
+    <string name="voter_not_on_roll_msg">Your name is not on the voter roll for this election.</string>
+    <string name="no_data_available">No data available</string>
+    <string name="activate">Activate</string>
+    <string name="deactivate">Deactivate</string>
+    <string name="super_admin">Super Admin</string>
+
+    <!-- E-Voting -->
+    <string name="active_elections">Active Elections</string>
+    <string name="nominee_application">Nominee Application</string>
+    <string name="nominee_approval_title">Nominee Approval</string>
+    <string name="no_nominees_found">No nominees found.</string>
+    <string name="candidate_info">Candidate Information</string>
+    <string name="party_info">Political Party Information</string>
+    <string name="party_name_hint">Party Name</string>
+    <string name="symbol">Symbol</string>
+    <string name="submit_nomination">Submit Nomination</string>
+    <string name="area_seat">Area/Seat</string>
+    <string name="voter_registration">Voter Registration</string>
+    <string name="voter_application">Voter Application</string>
+    <string name="detailed_address">Detailed Address</string>
+    <string name="election_polling_center">Election Polling Center</string>
+    <string name="election_type">Election Type</string>
+    <string name="voting_zone">Voting Zone</string>
+    <string name="polling_center">Polling Center</string>
+    <string name="voter_verification">Voter Verification</string>
+    <string name="voter_verify_desc">Verify your voter status using NID</string>
+    <string name="voter_not_registered_msg">You are not registered as a voter yet.</string>
+    <string name="vote_confirm_warning">Are you sure you want to cast your vote? This action cannot be undone.</string>
+    <string name="submit_application">Submit Application</string>
+    <string name="apply_as_nominee">Apply as Nominee</string>
+    <string name="view_election_results">View Election Results</string>
+    <string name="election_management">Election Management</string>
+    <string name="election_results">Election Results</string>
+    <string name="results">Results</string>
+    <string name="no_votes_cast">No votes have been cast in this election yet.</string>
+    <string name="voter_mgmt">Voter Management</string>
+    <string name="no_voter_found">No voters found.</string>
+
+    <!-- E-Tender -->
+    <string name="tender_notices">Tender Notices</string>
+    <string name="ongoing_tenders">Ongoing Tenders</string>
+    <string name="all_tenders">All Tenders</string>
+    <string name="no_tenders_found">No tenders found.</string>
+    <string name="new_tender_notice">New Tender Notice</string>
+    <string name="notices">Notices</string>
+    <string name="bids">Bids</string>
+    <string name="awards">Awards</string>
+    <string name="etender_mgmt_panel">E-Tender Management Panel</string>
+    <string name="my_bids">My Bids</string>
+    <string name="my_bids_title">My Bid History</string>
+    <string name="no_bids_submitted">No bids submitted yet.</string>
+    <string name="tender_details">Tender Details</string>
+    <string name="tender_description">Tender Description</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="work_location">Work Location</string>
+    <string name="bidder_name">Bidder Name</string>
+    <string name="company_name">Company Name</string>
+    <string name="nid">NID</string>
+    <string name="bid_amount">Bid Amount</string>
+    <string name="completion_days">Completion Days</string>
+    <string name="experience_years">Experience Years</string>
+    <string name="emd_receipt_no">EMD Receipt No</string>
+    <string name="previous_works">Previous Works</string>
+    <string name="estimated_cost">Estimated Cost</string>
+    <string name="emd_amount">EMD Amount</string>
+    <string name="apply_for_tender">Apply for Tender</string>
+    <string name="tender_management">Tender Management</string>
+    <string name="tender_no">Tender No</string>
+    <string name="bid_info_text">Bids: %1$d</string>
+    <string name="lowest_bid_text">Lowest Bid: ৳ %1$s</string>
+    <string name="tender_closed">Tender Closed</string>
+    <string name="submit_bid">Submit Bid</string>
+    <string name="tender_no_label">Tender No: %1$s</string>
+    <string name="bid_amount_label">Bid Amount: ৳ %1$s</string>
+    <string name="tender_label">Tender: %1$s</string>
+    <string name="bidder_label">Bidder: %1$s</string>
+    <string name="lowest">Lowest</string>
+
+    <!-- Health (EPI) -->
+    <string name="register_child">Register Child</string>
+    <string name="child_info">Child Information</string>
+    <string name="child_name">Child Name</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="gender">Gender</string>
+    <string name="guardian_info">Guardian Information</string>
+    <string name="father_name">Father\'s Name</string>
+    <string name="mother_name">Mother\'s Name</string>
+    <string name="mobile_no">Mobile No</string>
+    <string name="full_address">Full Address</string>
+    <string name="ward_no">Ward No</string>
+    <string name="union_municipality">Union/Municipality</string>
+    <string name="upazila">Upazila</string>
+    <string name="district">District</string>
+    <string name="vaccination_schedule">Vaccination Schedule</string>
+    <string name="view_vaccine_schedule">View Vaccine Schedule</string>
+    <string name="epi_management">EPI Management</string>
+    <string name="epi_mgmt_panel">EPI Management Panel</string>
+    <string name="total_children">Total Children</string>
+    <string name="upcoming_vaccination">Upcoming Vaccination</string>
+    <string name="missed_vaccination">Missed Vaccination</string>
+    <string name="vaccine_given">Vaccine Given</string>
+    <string name="total_children_label">Total Children</string>
+    <string name="today_pending_missed">Today Pending/Missed</string>
+    <string name="child_registration_list">Child Registration List</string>
+    <string name="no_registration_found">No registrations found</string>
+    <string name="dose_label">Dose: %1$s</string>
+    <string name="scheduled_date_label">Scheduled Date: %1$s</string>
+    <string name="date_given_label">Date Given: %1$s</string>
+    <string name="health_center_label">Health Center: %1$s</string>
+    <string name="batch_label">Batch: %1$s</string>
+    <string name="given_by_label">Given By: %1$s</string>
+    <string name="health_center">Health Center</string>
+    <string name="health_worker_name">Health Worker Name</string>
+    <string name="batch_no">Batch No</string>
+    <string name="comments_optional">Comments (Optional)</string>
+
+    <!-- Family Card (TCB) -->
+    <string name="apply_for_card">Apply for Card</string>
+    <string name="apply_new">Apply New</string>
+    <string name="family_card_application">Family Card Application</string>
+    <string name="family_card_apply_desc">Apply for a new TCB family card</string>
+    <string name="card_holder_name">Card Holder Name</string>
+    <string name="husband_father_name">Husband/Father\'s Name</string>
+    <string name="family_info">Family Information</string>
+    <string name="family_members_count">Family Members Count</string>
+    <string name="monthly_income">Monthly Income</string>
+    <string name="occupation">Occupation</string>
+    <string name="has_other_card_msg">Do you have any other social safety net card?</string>
+    <string name="doc_upload">Document Upload</string>
+    <string name="select_photo">Select Photo</string>
+    <string name="nid_file">NID File (PDF/Image)</string>
+    <string name="family_card_details">Family Card Details</string>
+    <string name="tcb_stock_management">TCB Stock Management</string>
+    <string name="stock_mgmt">Stock Management</string>
+    <string name="product_distribution">Product Distribution</string>
+    <string name="distribution_history">Distribution History</string>
+    <string name="application_info">Application Information</string>
+    <string name="download_pdf">Download Card PDF</string>
+    <string name="download_card_pdf">Download Card PDF</string>
+    <string name="check_status">Check Status</string>
+    <string name="check_application_status">Check Application Status</string>
+    <string name="application_status">Application Status</string>
+    <string name="application_mgmt">Application Management</string>
+    <string name="card_holder_label">Card Holder: %1$s</string>
+    <string name="card_details">Card Details</string>
+    <string name="stock_mgmt_title">Stock Management</string>
+    <string name="no_stock_found">No stock added yet.</string>
+    <string name="no_stock_added">No stock added</string>
+    <string name="card_history_title">Card Based TCB History</string>
+    <string name="card_based_tcb_history">Card Based TCB History</string>
+    <string name="remaining_label">Remaining: Oil %1$d L, Rice %2$d KG, Pulse %3$d KG, Sugar %4$d KG, Cash %5$s</string>
+
+    <!-- Admin / User Management -->
+    <string name="admin_panel">Admin Panel</string>
+    <string name="user_management">User Management</string>
+    <string name="user_management_sub">Manage users and roles</string>
+    <string name="change_role">Change Role</string>
+    <string name="all_applications">All Applications</string>
+    <string name="all_applications_sub">Review submitted applications</string>
+    <string name="total_applications">Total %1$d Applications</string>
+    <string name="no_application_found">No applications found.</string>
+    <string name="voter_application_label">Voter Application</string>
+    <string name="nominee_application_label">Nominee Application</string>
+    <string name="epi_registration">EPI Registration</string>
+    <string name="tender_bid">Tender Bid</string>
+    <string name="pending">PENDING</string>
+    <string name="approved">APPROVED</string>
+    <string name="rejected">REJECTED</string>
+
+    <!-- More Labels -->
+    <string name="birth_date_label">Birth Date: %1$s</string>
+    <string name="father_label">Father: %1$s</string>
+    <string name="mother_label">Mother: %1$s</string>
+    <string name="parents_label">Parents: %1$s</string>
+    <string name="ward_label">Ward: %1$s</string>
+    <string name="card_number_label">Card Number: %1$s</string>
+    <string name="meta_dob_card">Birth Date: %1$s  •  Card: %2$s</string>
+    <string name="meta_parents_mobile">Parents: %1$s  •  Mobile: %2$s</string>
+    <string name="days_count">%1$d Days</string>
+    <string name="experience_count">%1$d Years</string>
+
+    <!-- Input Hints -->
+    <string name="enter_card_no_hint">Enter Card Number</string>
+    <string name="enter_card_number">Enter Card Number</string>
+    <string name="tender_no_hint">Tender No</string>
+    <string name="title_hint">Title</string>
+    <string name="category_hint">Category</string>
+    <string name="cycle_month_hint">Cycle (YYYY-MM)</string>
+    <string name="dealer_name_hint">Dealer Name</string>
+    <string name="oil_litre_hint">Oil (Litre)</string>
+    <string name="rice_kg_hint">Rice (KG)</string>
+    <string name="pulse_kg_hint">Pulse (KG)</string>
+    <string name="sugar_kg_hint">Sugar (KG)</string>
+    <string name="cash_amount_hint">Cash Amount (৳)</string>
+    <string name="total_cards_hint">Total Cards</string>
+    <string name="batch_label_hint">Batch Label</string>
+    <string name="vaccine_name">Vaccine Name</string>
+
+    <!-- Navigation Labels -->
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <!-- Specific Desc/Msg -->
+    <string name="scan_card_distribute_desc">Scan card to distribute products</string>
+    <string name="stock_mgmt_desc">View and add ward/cycle based stock</string>
+    <string name="dist_history_desc">View previous distribution sessions and logs</string>
+    <string name="card_history_desc">Search distribution history by card number.</string>
+    <string name="waiting_for_approval_msg">Application is still waiting for approval. Vaccination schedule will be available after approval.</string>
+    <string name="child_not_found_msg">No child found. Please verify the card number.</string>
+    <string name="no_distribution_logs">No distribution logs in this session.</string>
+    <string name="helpline_text">Helpline: 16123</string>
+</resources>

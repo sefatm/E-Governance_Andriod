@@ -1,0 +1,7 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:drawable="@drawable/logo_govt"
+        android:width="72dp"
+        android:height="72dp"
+        android:gravity="center" />
+</layer-list>

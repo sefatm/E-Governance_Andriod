@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bangladesh Govt Official Theme -->
+    <color name="bg_primary">#F8F9FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_dark">#006A4E</color> <!-- Flag Green -->
+    <color name="accent_primary">#006A4E</color>
+    <color name="accent_secondary">#F42A41</color> <!-- Flag Red -->
+    <color name="accent_light_green">#E8F5E9</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="text_hint">#9AA0A6</color>
+    <color name="border_color">#DADCE0</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#2E7D32</color>
+    <color name="success_bg">#E8F5E9</color>
+    <color name="warning_orange">#F9AB00</color>
+    <color name="warning_bg">#FFF3E0</color>
+    <color name="error_red">#D93025</color>
+    <color name="error_bg">#FFEBEE</color>
+    <color name="info_blue">#1976D2</color>
+    <color name="info_bg">#E3F2FD</color>
+    <color name="module_tender">#1976D2</color>
+    <color name="module_family">#7B1FA2</color>
+    <color name="module_health">#F42A41</color>
+    <color name="module_admin">#37474F</color>
+
+    <!-- Legacy/System Colors -->
+    <color name="accent_blue">#006A4E</color>
+    <color name="accent_light_blue">#008450</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cvCandidate"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardBackgroundColor="@color/bg_card"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/border_color"
+    app:strokeWidth="1dp"
+    android:checkable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:gravity="center">
+
+        <!-- Candidate Photo -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            app:cardCornerRadius="30dp"
+            app:cardBackgroundColor="@color/bg_dark"
+            app:strokeColor="@color/accent_blue"
+            app:strokeWidth="2dp"
+            app:cardElevation="0dp"
+            android:layout_marginBottom="10dp">
+            <ImageView
+                android:id="@+id/ivCandidatePhoto"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_user"
+                android:contentDescription="Candidate photo"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/tvCandidateName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Candidate Name"
+            android:textColor="@color/text_primary"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:maxLines="2"
+            android:layout_marginBottom="3dp"/>
+
+        <!-- Party -->
+        <TextView
+            android:id="@+id/tvParty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Party Name"
+            android:textColor="@color/text_secondary"
+            android:textSize="10sp"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Symbol box -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/bg_dark"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="0dp"
+            android:layout_marginBottom="8dp">
+            <TextView
+                android:id="@+id/tvSymbol"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Symbol"
+                android:textColor="@color/white"
+                android:textSize="10sp"
+                android:gravity="center"
+                android:padding="6dp"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Select Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSelect"
+            style="@style/OutlineButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select"
+            android:textSize="11sp"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Back button -->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_arrow_back"
+        android:background="@drawable/bg_icon_button"
+        android:contentDescription="Back"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Icon -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        app:cardBackgroundColor="@color/bg_card"
+        app:cardCornerRadius="36dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/border_color"
+        app:strokeWidth="1dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp">
+        <ImageView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_email"
+            android:contentDescription="Email"
+            app:tint="@color/accent_primary"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Verify OTP"
+        android:textColor="@color/text_primary"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/tvOtpSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/otp_sent_msg"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- OTP Input Row — 6 individual boxes -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="8dp">
+
+        <EditText android:id="@+id/etOtp1" style="@style/OtpBox"/>
+        <EditText android:id="@+id/etOtp2" style="@style/OtpBox"/>
+        <EditText android:id="@+id/etOtp3" style="@style/OtpBox"/>
+        <EditText android:id="@+id/etOtp4" style="@style/OtpBox"/>
+        <EditText android:id="@+id/etOtp5" style="@style/OtpBox"/>
+        <EditText android:id="@+id/etOtp6" style="@style/OtpBox"/>
+
+    </LinearLayout>
+
+    <!-- Timer -->
+    <TextView
+        android:id="@+id/tvTimer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Expires in 04:59"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Verify Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVerify"
+        style="@style/PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="Verify OTP"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Resend OTP -->
+    <TextView
+        android:id="@+id/tvResend"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resend OTP"
+        android:textColor="@color/accent_primary"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:enabled="false"
+        android:alpha="0.5"/>
+
+</LinearLayout>

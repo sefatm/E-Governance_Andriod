@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp">
+
+    <!-- Success Icon -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        app:cardBackgroundColor="@color/success_bg"
+        app:cardCornerRadius="44dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/success_green"
+        app:strokeWidth="1dp"
+        android:layout_marginBottom="24dp">
+        <ImageView
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_check_circle"
+            android:contentDescription="Success"
+            app:tint="@color/success_green"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vote Submitted!"
+        android:textColor="@color/text_primary"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your vote has been submitted successfully."
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Transaction Info Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/bg_card"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/border_color"
+        app:strokeWidth="1dp"
+        android:layout_marginBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <!-- Transaction ID -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Transaction ID"
+                    android:textColor="@color/text_hint"
+                    android:textSize="12sp"/>
+                <TextView
+                    android:id="@+id/tvTransactionId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="#TXN-2026-98471"
+                    android:textColor="@color/accent_light_blue"
+                    android:textSize="12sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View android:layout_width="match_parent" android:layout_height="0.5dp"
+                android:background="@color/border_color" android:layout_marginBottom="12dp"/>
+
+            <!-- Date Time -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Date &amp; Time"
+                    android:textColor="@color/text_hint" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvDateTime"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="19 May 2026, 14:32 PM"
+                    android:textColor="@color/text_primary" android:textSize="12sp"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="0.5dp"
+                android:background="@color/border_color" android:layout_marginBottom="12dp"/>
+
+            <!-- Election -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Election"
+                    android:textColor="@color/text_hint" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvElectionName"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Mayor Election 2026"
+                    android:textColor="@color/text_primary" android:textSize="12sp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- View Results Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnViewResults"
+        style="@style/PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="View Results"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Back to Home -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnHome"
+        style="@style/OutlineButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Back to Home"/>
+
+</LinearLayout>
